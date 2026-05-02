@@ -1,0 +1,4 @@
+echo ".env" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "data/chroma_db/" >> .gitignore
+echo "data/uploads/" >> .gitignore
